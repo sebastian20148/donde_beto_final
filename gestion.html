@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script src="app.js" defer></script>
+  <meta charset="UTF-8">
+  <title>Gestión de cuenta</title>
+  <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+  <main class="pantalla">
+    
+    
+    <div class="card-gestion">
+      <a href="dashboard.html" class="btn btn-atras">← Atrás</a>
+      <div class="header-equipo-gestion">
+        <h2>Equipo Rojo</h2>
+        <p class="total">Total: <strong>$24.000</strong></p>
+        <p class="estado-cuenta">Estado de cuenta: <strong>Abierta</strong></p>
+        <div class="botones-accion-gestion">
+        <a href="cobrar.html" class="btn btn-tercero" data-soon="true">Cobrar</a>
+        <a href="divicion.html" class="btn btn-tercero">Dividir cuenta</a>
+      </div>
+      </div>
+      <p></p>
+      
+      <div class="busqueda-productos">
+        <input type="text" class="input-text" placeholder="Buscar productos...">
+      </div>
+      <div
+id="listaProductosGestion"
+class="lista-productos-gestion">
+</div>
+<div class="botones-accion">
+  <button
+    id="btnGuardarConsumo"
+    class="btn btn-principal">
+    Guardar consumo
+  </button>
+</div>
+ 
+  </main>
+</body>
+</html>

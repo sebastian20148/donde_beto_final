@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventario</title>
+  <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+    <script src="app.js" defer></script>
+  <main class="pantalla">
+  <div class="card-inventario">
+  <div class="header-inventario">
+        <a href="dashboard.html" class="btn btn-atras">← Atrás></a>
+    <h2>Control Inventario</h2>
+    <div class="busqueda-productos">
+        <input type="text" class="input-text" placeholder="Buscar productos...">
+      </div>
+    </div>
+  <div class="tabla-inventario">
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Stock actual</th>
+          <th>Última reposición</th>
+          <th>Estado</th>
+          <th>Ajustar</th>
+        </tr>
+      </thead>
+        <tbody id="tablaProductos">
+</tbody>
+  </div>
+    <div class="botones-accion">
+        <button id="btnAgregarProducto" type="button" class="btn btn-principal"> Agregar nuevo producto </button>
+        <button type="submit" class="btn btn-principal-2" data-soon="true">Exportar Excel</button>
+    </div>
+    </div>
+</main>
+</body>
+</html>

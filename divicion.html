@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divicion de cuenta</title>
+  <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+      <script src="app.js" defer></script>
+    <main class="pantalla">
+           <div class="card-divicion">
+    <a href="dashboard.html" class="btn btn-atras">← Atrás</a>
+        <img src="pictures/image 3.png" alt="Cancha Donde Beto" class="logo-header">
+            <div class="botones-arriba">  
+   <button type="button" class="btn btn-secundario" id="modoIgual">En partes iguales</button>
+                <button type="button" class="btn btn-secundario" id="modoJugador">Por jugador</button>
+                 <input type="text" class="input-text" placeholder="Nombre..."> <span class="agregar">Agregar jugador</span>
+            </div>
+           <div class="productos-equipo">
+            <h2>Productos del equipo</h2>
+            <div class="producto-item" data-precio="5000">
+            <input type="number" min="0" max="2" value="0" class="cantidad-input">
+            <label for="cerveza">Cerveza Aguila</label>
+            <span class="cantidad">2</span>
+             </div>
+            <div class="producto-item" data-precio="2500">
+            <input type="number" min="0" max="2" value="0" class="cantidad-input">
+             <label for="gansito">Gansito</label>
+            <span class="cantidad">1</span>
+             </div>
+         <div class="producto-item" data-precio="4000">
+          <input type="number" min="0" max="2" value="0" class="cantidad-input">
+            <label for="papas">Papas</label>
+            <span class="cantidad">3</span>
+         </div>
+        <div class="producto-item" data-precio="500">
+      <input type="number" min="0" max="2" value="0" class="cantidad-input">
+            <label for="bombom">Bombombum</label>
+            <span class="cantidad">1</span>
+        </div>
+        </div>
+            <p class="total">Asignar a jugador:</p>
+            <div class="asigna-jugador">
+                <button type="button" class="btn btn-inicial jugador">A</button>
+                <button type="button" class="btn btn-inicial jugador">B</button>
+                <button type="button" class="btn btn-inicial jugador">C</button>
+                <button type="button" class="btn btn-inicial jugador">D</button>
+            </div>
+            <div class="total-jugador">
+                 <p class="total">Total asignado: <strong id="totalAsignado">$0</strong></p>
+                 <p></p>
+                 <p class="total">Total del equipo: <strong id="totalEquipo">$0</strong></p>
+                  <p class="total">Faltan por asignar: <strong id="faltante">$0</strong></p>
+            </div>
+            <div class="botones-abajo-divicion">
+                <button type="submit" class="btn btn-principal" data-soon="true">Generar QR individual</button>
+                 <button type="submit" class="btn btn-principal" data-soon="true">Enviar recordatorio a WhatsApp</button>
+            </div>
+         </div>
+    </main>
+</body>
+</html>
